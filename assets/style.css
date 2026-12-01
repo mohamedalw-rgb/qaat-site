@@ -52,7 +52,9 @@ a:hover { color: var(--wine-deep); }
 .nav a { text-decoration: none; color: var(--muted); font-size: 15px; padding: 6px 10px; border-radius: 999px; }
 .nav a:hover { color: var(--wine); background: var(--sand); }
 .nav .lang { border: 1px solid var(--line); color: var(--wine); font-weight: 600; }
-@media (max-width: 640px) { .nav .hide-sm { display: none; } }
+.nav .social { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; padding: 0; color: var(--wine); border: 1px solid var(--line); }
+.nav .social:hover { color: #fff; background: var(--wine); }
+@media (max-width: 640px) { .nav .hide-sm { display: none; } .top .brand small { display: none; } .nav .social { width: 34px; height: 34px; } }
 
 /* ———— البطل ———— */
 .hero { position: relative; overflow: hidden; padding: 56px 0 72px; }

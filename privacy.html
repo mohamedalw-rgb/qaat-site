@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- س20: GitHub Pages لا يسمح بالترويسات، فالحماية في meta: لا سكربتات إطلاقًا، والخطوط من Google فقط -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>سياسة الخصوصية — احجزلي</title>
 <meta name="description" content="كيف يجمع تطبيق احجزلي بياناتك ويستخدمها ويحميها، ومع من يشاركها، وكيف تحذف حسابك.">
 <meta name="theme-color" content="#5b1f3a">
@@ -26,7 +29,7 @@
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="#5b1f3a"/><path d="M17 50V30a15 15 0 0 1 30 0v20" fill="none" stroke="#e2c68c" stroke-width="3.2" stroke-linecap="round"/><path d="M24 50V32a8 8 0 0 1 16 0v18" fill="none" stroke="#e2c68c" stroke-width="2" stroke-linecap="round" opacity=".6"/><path d="M12 50h40" stroke="#e2c68c" stroke-width="3.2" stroke-linecap="round"/><circle cx="32" cy="14.5" r="2.4" fill="#e2c68c"/></svg>
       <span><b>احجزلي</b><br><small>أفراح · فلل · شاليهات · خدمات</small></span>
     </a>
-    <nav class="nav"><a class="hide-sm" href="index.html#sections">الأقسام</a><a class="hide-sm" href="index.html#owners">لأصحاب القاعات</a><a class="hide-sm" href="privacy.html">الخصوصية</a><a class="lang" href="en/privacy.html" hreflang="en" lang="en">English</a></nav>
+    <nav class="nav"><a class="social" href="https://www.facebook.com/profile.php?id=61595833717269" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5H16.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z"/></svg></a><a class="social" href="https://www.instagram.com/ehjizli_/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg></a><a class="hide-sm" href="index.html#sections">الأقسام</a><a class="hide-sm" href="index.html#owners">لأصحاب القاعات</a><a class="hide-sm" href="privacy.html">الخصوصية</a><a class="lang" href="en/privacy.html" hreflang="en" lang="en">English</a></nav>
   </div>
 </header>
 <main id="main">
@@ -53,16 +56,16 @@
     <tbody>
       <tr><td>معرّف مجهول للجهاز</td><td>رقم عشوائي يُنشأ تلقائيًا لا يحمل اسمك</td><td>عند أول فتح للتطبيق</td></tr>
       <tr><td>بيانات التسجيل</td><td>الاسم، رقم هاتف للتواصل، البلدة</td><td>شاشة التسجيل عند أول فتح</td></tr>
-      <tr><td>رقم الهاتف المؤكَّد</td><td>رقمك بعد تأكيده برمز</td><td>عند أول حجز أو دخول صاحب إدراج</td></tr>
+      <tr><td>رقم الهاتف المؤكَّد</td><td>رقمك بعد تأكيده برمز</td><td>عند أول حجز أو دخول صاحب خدمة</td></tr>
       <tr><td>بيانات الحجز</td><td>الاسم وهاتف التواصل، التاريخ أو الليالي، عدد الضيوف، وقت ومكان المناسبة (للخدمات)، ملاحظتك، ومراحل الطلب والعربون</td><td>عند إرسال طلب حجز</td></tr>
       <tr><td>معلومات الجهاز</td><td>نوع النظام (أندرويد/آيفون)، طراز الهاتف، إصدار النظام وإصدار التطبيق</td><td>عند الفتح، إذا تغيّر شيء أو مرّ أسبوع</td></tr>
       <tr><td>رمز الإشعارات</td><td>رمز من Google يسمح بإرسال الإشعارات إلى جهازك</td><td>إذا سمحت بالإشعارات</td></tr>
-      <tr><td>بيانات الاستخدام</td><td>مشاهدات صفحات الإدراجات، ظهور الإعلانات والنقر عليها، المفضلة</td><td>أثناء التصفح</td></tr>
-      <tr><td>لأصحاب الإدراجات</td><td>بيانات الإدراج وصوره، الأسعار، الأيام المغلقة، طريقة استلام العربون كما تكتبها، وسجل الاشتراك والدفعات</td><td>عند إدارة الإدراج</td></tr>
+      <tr><td>بيانات الاستخدام</td><td>مشاهدات صفحات الخدمات، ظهور الإعلانات والنقر عليها، المفضلة</td><td>أثناء التصفح</td></tr>
+      <tr><td>لأصحاب الخدمات</td><td>بيانات الخدمة وصورها، الأسعار، الأيام المغلقة، طريقة استلام العربون كما تكتبها، وسجل الاشتراك والدفعات</td><td>عند إدارة الخدمة</td></tr>
     </tbody>
   </table>
   </div>
-  <p><b>ما لا نجمعه:</b> موقعك الجغرافي، جهات الاتصال، الرسائل، الكاميرا أو الميكروفون، وبيانات البطاقات البنكية. يطلب التطبيق إذن الإشعارات فقط، ويطلب صاحب الإدراج الوصول إلى معرض الصور عند اختيار صور مكانه.</p>
+  <p><b>ما لا نجمعه:</b> موقعك الجغرافي، جهات الاتصال، الرسائل، الكاميرا أو الميكروفون، وبيانات البطاقات البنكية. يطلب التطبيق إذن الإشعارات فقط، ويطلب صاحب الخدمة الوصول إلى معرض الصور عند اختيار صور مكانه.</p>
 
   <h2 id="use">كيف نستخدم البيانات</h2>
   <ul>
@@ -71,7 +74,7 @@
     <li>تأكيد رقم هاتفك بإرسال رمز أو باستقبال رسالة منك عبر واتساب.</li>
     <li>الترحيب بك باسمك، وتعبئة نموذج الحجز تلقائيًا.</li>
     <li>عرض إعلانات بحسب <b>المنطقة والقسم</b> فقط (لا نبني ملفًا شخصيًا عنك للإعلانات، ولا نستخدم شبكات إعلانية خارجية).</li>
-    <li>إحصاءات عامة لتحسين التطبيق، ولإطلاع أصحاب الإدراجات والمعلنين على أعداد المشاهدات والنقرات (أرقام إجمالية بلا هويات).</li>
+    <li>إحصاءات عامة لتحسين التطبيق، ولإطلاع أصحاب الخدمات والمعلنين على أعداد المشاهدات والنقرات (أرقام إجمالية بلا هويات).</li>
     <li>معرفة أنواع الأجهزة وإصدارات التطبيق المستخدمة لتخطيط التحديثات.</li>
     <li>منع إساءة الاستخدام (مثل حد لعدد طلبات الحجز اليومية) وحماية الحسابات.</li>
   </ul>
@@ -102,7 +105,7 @@
   <ul>
     <li>بيانات الحساب والحجوزات: ما دام حسابك قائمًا، وتُحذف عند حذف الحساب.</li>
     <li>تفاصيل سجل الاستخدام: نحو 400 يوم، ثم تبقى أرقام يومية إجمالية فقط (بلا معرّفات).</li>
-    <li>سجل اشتراكات أصحاب الإدراجات ودفعاتهم: ما دام ذلك لازمًا لأغراض المحاسبة.</li>
+    <li>سجل اشتراكات أصحاب الخدمات ودفعاتهم: ما دام ذلك لازمًا لأغراض المحاسبة.</li>
   </ul>
 
   <h2 id="rights">حقوقك</h2>
