@@ -225,3 +225,12 @@ table.data tr:last-child td { border-bottom: 0; }
 .ltr { direction: ltr; unicode-bidi: isolate; display: inline-block; }
 .sr-skip { position: absolute; inset-inline-start: -999px; top: 8px; z-index: 20; background: var(--wine); color: #fff; padding: 8px 14px; border-radius: 8px; }
 .sr-skip:focus { inset-inline-start: 8px; }
+
+/* ———— صفحة التحميل ———— */
+.get { text-align: center; padding: 56px 0 72px; }
+.get .app-icon { margin: 0 auto; border-radius: 30px; box-shadow: var(--shadow); }
+.get .lead { margin-inline: auto; }
+.get .stores { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px; margin: 28px 0 8px; }
+.get .stores a { display: inline-flex; border-radius: 12px; }
+.get .stores img { height: 60px; width: auto; }
+@media (max-width: 420px) { .get .stores { flex-direction: column; } .get .stores img { height: 64px; } }
