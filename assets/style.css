@@ -34,9 +34,11 @@ section { padding: 76px 0; }
 .nav { display: flex; align-items: center; gap: 6px; }
 .nav a { text-decoration: none; color: var(--on-navy); font-size: 15px; font-weight: 600; padding: 6px 12px; border-radius: 999px; }
 .nav a:hover { color: var(--gold-hi); }
-.nav .social, .nav .lang { border: 1px solid rgba(227, 189, 108, .55); color: var(--gold); }
+.nav .lang { border: 1px solid var(--gold); color: var(--gold-hi); }
+.nav .social { background: var(--gilt); color: var(--navy-deep); }
 .nav .social { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; padding: 0; }
-.nav .social:hover, .nav .lang:hover { background: var(--gold); color: var(--navy-deep); }
+.nav .social:hover { filter: brightness(1.1); color: var(--navy-deep); }
+.nav .lang:hover { background: var(--gold); color: var(--navy-deep); }
 @media (max-width: 760px) { .nav .hide-sm, .top .brand small { display: none; } .brand b { font-size: 22px; } .brand img { width: 42px; } .top .wrap { height: 64px; gap: 8px; } }
 
 /* ———— الكحلي المذهّب ———— */
@@ -89,8 +91,9 @@ h1 .gilt { display: block; padding-bottom: .22em; margin-bottom: -.16em; }
 /* ———— بطاقات الأقسام: كريمي بإطار مذهّب وشريط كحلي كالغلاف ———— */
 .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 @media (max-width: 860px) { .cards { grid-template-columns: repeat(2, 1fr); gap: 14px; } }
-.card { overflow: hidden; border-radius: var(--radius); border: 2px solid transparent; text-align: center;
+.card { display: block; text-decoration: none; transition: transform .15s ease; overflow: hidden; border-radius: var(--radius); border: 2px solid transparent; text-align: center;
   background: linear-gradient(180deg, #fffaf0, var(--cream-2)) padding-box, var(--gilt) border-box; box-shadow: 0 18px 30px -20px rgba(10, 26, 56, .55); }
+.card:hover { transform: translateY(-4px); }
 .card img { width: min(148px, 78%); height: auto; aspect-ratio: 1; object-fit: contain; margin: 14px auto 10px; }
 .card h3 { margin: 0; padding: 9px 8px 11px; font-size: 18px; color: var(--cream); background: linear-gradient(180deg, var(--navy), var(--navy-deep)); border-top: 2px solid var(--gold); }
 
@@ -129,19 +132,23 @@ h1 .gilt { display: block; padding-bottom: .22em; margin-bottom: -.16em; }
 @media (max-width: 420px) { .stores { flex-direction: column; } }
 
 /* ———— الصفحات القانونية: كريمي هادئ للقراءة ———— */
-.doc { padding: 52px 0 80px; }
-.doc header { margin-bottom: 28px; padding-bottom: 20px; border-bottom: 2px solid var(--gold); }
-.doc header p { margin: 0; color: var(--muted); font-size: 15px; }
-.doc h1 { font-size: clamp(30px, 4.4vw, 44px); }
-.doc h2 { font-size: 24px; margin-top: 38px; }
+.doc { padding: 26px 0 80px; }
+.doc-head { padding: 46px 0 44px; border-bottom: 2px solid var(--gold); }
+@media (max-width: 860px) { .doc-head .curves { width: 120px; } }
+.doc-head h1 { font-size: clamp(32px, 4.8vw, 50px); margin: 2px 0 8px; padding-bottom: .12em; background: var(--gilt-text); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.doc-head p { margin: 0; font-size: 16px; }
+.doc-head b { color: var(--gold-hi); }
+.doc h2 { font-size: 24px; margin-top: 38px; padding-inline-start: 14px; border-inline-start: 4px solid var(--gold); }
+.doc li::marker { color: var(--gold-lo); font-weight: 700; }
+.doc a { color: var(--gold-ink); font-weight: 600; }
 .doc h3 { font-size: 18px; margin-top: 20px; }
 .doc ul { padding-inline-start: 1.3em; }
 .doc li { margin-bottom: 6px; }
 .doc .box { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 22px; margin: 18px 0; }
 .doc .box.gold { border: 1.5px solid var(--gold); background: var(--cream); }
 .toc { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
-.toc a { font-size: 14px; font-weight: 600; text-decoration: none; padding: 4px 14px; border-radius: 999px; background: var(--navy); color: var(--cream); }
-.toc a:hover { background: var(--royal); }
+.toc a { font-size: 14px; font-weight: 600; text-decoration: none; padding: 4px 14px; border-radius: 999px; color: var(--gold-hi); border: 1px solid var(--gold); }
+.toc a:hover { background: var(--gold); color: var(--navy-deep); }
 table.data { width: 100%; border-collapse: collapse; font-size: 15.5px; background: #fff; border: 1px solid var(--line); }
 table.data th, table.data td { padding: 10px 14px; text-align: start; vertical-align: top; border-bottom: 1px solid var(--line); }
 table.data th { background: var(--navy); font-weight: 700; color: var(--cream); }
@@ -157,11 +164,11 @@ table.data th { background: var(--navy); font-weight: 700; color: var(--cream); 
 .foot a:not(.brand) { color: var(--cream); text-decoration: none; }
 .foot a:not(.brand):hover { color: var(--gold); text-decoration: underline; }
 .foot .legal { grid-column: 1 / -1; border-top: 1px solid rgba(227, 189, 108, .3); padding-top: 18px; font-size: 14px; }
-.ltr { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+.ltr { white-space: nowrap; direction: ltr; unicode-bidi: isolate; display: inline-block; }
 .sr-skip { position: absolute; inset-inline-start: -999px; top: 8px; z-index: 20; background: var(--gold); color: var(--navy-deep); padding: 8px 14px; border-radius: 8px; }
 .sr-skip:focus { inset-inline-start: 8px; }
 @media (prefers-reduced-motion: no-preference) {
   .emblem::after { animation: glow 5s ease-in-out infinite; }
   @keyframes glow { 50% { opacity: .5; } }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn, .card { transition: none; } }
