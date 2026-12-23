@@ -3,26 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- س20: GitHub Pages لا يسمح بالترويسات، فالحماية في meta: لا سكربتات إطلاقًا، والخطوط من Google فقط -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<!-- س20: GitHub Pages لا يسمح بالترويسات، فالحماية في meta: لا سكربتات إطلاقًا، والخطوط من الموقع نفسه -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Ehjizli — Book the venue for your occasion</title>
 <meta name="description" content="Ehjizli: book wedding halls, villas, chalets and event services in your area. Choose your day from each venue's calendar and request a booking directly from the venue owner.">
-<meta name="theme-color" content="#5b1f3a">
+<meta name="theme-color" content="#0a1a38">
 <link rel="canonical" href="https://mohamedalw-rgb.github.io/qaat-site/en/">
 <link rel="alternate" hreflang="ar" href="https://mohamedalw-rgb.github.io/qaat-site/">
 <link rel="alternate" hreflang="en" href="https://mohamedalw-rgb.github.io/qaat-site/en/">
 <meta property="og:title" content="Ehjizli — Book the venue for your occasion">
 <meta property="og:description" content="Ehjizli: book wedding halls, villas, chalets and event services in your area. Choose your day from each venue's calendar and request a booking directly from the venue owner.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://mohamedalw-rgb.github.io/qaat-site/assets/share.jpg">
-<meta property="og:image:width" content="1024">
-<meta property="og:image:height" content="500">
+<meta property="og:image" content="https://mohamedalw-rgb.github.io/qaat-site/assets/share-gold.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="../assets/logo.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="../assets/favicon.png" type="image/png">
+<link rel="preload" href="../assets/cairo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -30,85 +28,53 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="index.html" aria-label="Ehjizli">
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="#5b1f3a"/><path d="M17 50V30a15 15 0 0 1 30 0v20" fill="none" stroke="#e2c68c" stroke-width="3.2" stroke-linecap="round"/><path d="M24 50V32a8 8 0 0 1 16 0v18" fill="none" stroke="#e2c68c" stroke-width="2" stroke-linecap="round" opacity=".6"/><path d="M12 50h40" stroke="#e2c68c" stroke-width="3.2" stroke-linecap="round"/><circle cx="32" cy="14.5" r="2.4" fill="#e2c68c"/></svg>
-      <span><b>Ehjizli</b><br><small>Weddings · Villas · Chalets · Services</small></span>
+      <img src="../assets/mark-gold.webp" width="50" height="45" alt="">
+      <span><b>Ehjizli</b><small>Weddings · Villas · Chalets · Services</small></span>
     </a>
     <nav class="nav"><a class="social" href="https://www.facebook.com/profile.php?id=61595833717269" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5H16.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z"/></svg></a><a class="social" href="https://www.instagram.com/ehjizli_/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg></a><a class="hide-sm" href="index.html#sections">Sections</a><a class="hide-sm" href="index.html#owners">For venue owners</a><a class="hide-sm" href="privacy.html">Privacy</a><a class="lang" href="../index.html" hreflang="ar" lang="ar">العربية</a></nav>
   </div>
 </header>
 <main id="main">
-<section class="hero">
+<section class="royal hero">
+  <svg class="curves a" viewBox="0 0 520 300" fill="none" aria-hidden="true"><defs><linearGradient id="ga0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b98a3c" stop-opacity="0"/><stop offset=".45" stop-color="#d9ab57"/><stop offset=".68" stop-color="#fff3cd"/><stop offset="1" stop-color="#b98a3c"/></linearGradient><radialGradient id="sa0"><stop offset="0" stop-color="#fffbe9"/><stop offset=".25" stop-color="#fbe2a0" stop-opacity=".7"/><stop offset="1" stop-color="#fbe2a0" stop-opacity="0"/></radialGradient></defs><path d="M60 0C130 92 250 78 350 96S480 170 520 214" stroke="url(#ga0)" stroke-width="2.5"/><path d="M300 0C390 40 402 120 424 190S480 280 520 296" stroke="url(#ga0)" stroke-width="2.5"/><circle cx="399" cy="109" r="26" fill="url(#sa0)"/></svg><svg class="curves b" viewBox="0 0 520 300" fill="none" aria-hidden="true"><defs><linearGradient id="gb0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b98a3c" stop-opacity="0"/><stop offset=".45" stop-color="#d9ab57"/><stop offset=".68" stop-color="#fff3cd"/><stop offset="1" stop-color="#b98a3c"/></linearGradient><radialGradient id="sb0"><stop offset="0" stop-color="#fffbe9"/><stop offset=".25" stop-color="#fbe2a0" stop-opacity=".7"/><stop offset="1" stop-color="#fbe2a0" stop-opacity="0"/></radialGradient></defs><path d="M60 0C130 92 250 78 350 96S480 170 520 214" stroke="url(#gb0)" stroke-width="2.5"/><path d="M300 0C390 40 402 120 424 190S480 280 520 296" stroke="url(#gb0)" stroke-width="2.5"/><circle cx="399" cy="109" r="26" fill="url(#sb0)"/></svg>
   <div class="wrap">
     <div>
-      <span class="eyebrow">✦ The Ehjizli app for iPhone and Android</span>
-      <h1>Your venue,<br>on the day you need it.</h1>
-      <p class="lead">Pick your town, and Ehjizli shows the halls, villas and services there; then choose your day from each venue's calendar. Send a booking request in one tap — it goes straight to the venue owner.</p>
+      <h1><span class="gilt">One tap.</span>Your whole event, booked.</h1>
+      <p class="lead">Wedding halls, villas, chalets and every event service. Pick your town and your day, and your request goes straight to the venue owner.</p>
       <div class="actions">
-        <a class="btn btn-primary" href="app.html">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 19h16"/></svg>
-          Get the app
-        </a>
-        <a class="btn btn-ghost" href="#owners">I own a venue</a>
+        <a class="btn btn-primary" href="app.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.500M12 15l4.500-4.500M4 20h16"/></svg>Get the app</a>
+        <a class="btn btn-ghost" href="#owners">I own a venue or service</a>
       </div>
-      <p class="note">On the App Store and Google Play · Every booking starts as a request and is confirmed once the owner accepts.</p>
+      <p class="note">Available on the App Store and Google Play</p>
     </div>
-
-    <div class="arch-art" aria-hidden="true">
-      <div class="frame">
-        <div class="glow"></div>
-        <svg class="chandelier" viewBox="0 0 120 90" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-          <path d="M60 0v18"/><path d="M20 40c10 14 70 14 80 0"/><path d="M60 18c-22 0-36 10-40 22M60 18c22 0 36 10 40 22M60 18v28"/>
-          <path d="M20 40v8M40 48v8M60 46v12M80 48v8M100 40v8"/>
-          <circle cx="20" cy="52" r="3.4" fill="currentColor"/><circle cx="40" cy="60" r="3.4" fill="currentColor"/><circle cx="60" cy="62" r="3.8" fill="currentColor"/><circle cx="80" cy="60" r="3.4" fill="currentColor"/><circle cx="100" cy="52" r="3.4" fill="currentColor"/>
-        </svg>
-        <div class="card">
-          <div class="row"><b>Al-Lulu Hall</b><span class="pill">Available</span></div>
-          <div class="sub">Thursday · up to 400 guests</div>
-          <div class="days"><i></i><i class="busy"></i><i></i><i class="on"></i><i></i><i class="busy"></i><i></i></div>
-        </div>
-      </div>
-    </div>
+    <div class="emblem"><img src="../assets/logo-gold.webp" width="760" height="886" alt="Ehjizli golden logo"></div>
   </div>
 </section>
 
 <section id="sections">
   <div class="wrap">
-    <div class="section-head">
-      <div class="ornament">✦</div>
-      <h2>Every occasion, one place</h2>
-      <p>Four sections, each with its own way of booking.</p>
-    </div>
-    <div class="grid-3">
-      <article class="tile">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="14" r="5"/><circle cx="15" cy="14" r="5"/><path d="M10 4l2 2 2-2"/></svg></div>
-        <h3>Wedding halls</h3>
-        <p>Photos, capacity, amenities, and available days on a clear calendar.</p>
-      </article>
-      <article class="tile">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v7h14v-7"/><path d="M3 21c2 0 2-1.5 4.5-1.5S10 21 12 21s2-1.5 4.5-1.5S19 21 21 21"/></svg></div>
-        <h3>Villas &amp; chalets</h3>
-        <p>Overnight stays or day use, with check-in/out times and room counts.</p>
-      </article>
-      <article class="tile">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg></div>
-        <h3>Event services</h3>
-        <p>Photo studios, bands, DJs, decoration and catering — booked for your event's time and place.</p>
-      </article>
+    <div class="section-head"><h2>Everything for your event, in one place</h2><p>Choose a section to see photos and open dates.</p><svg class="rule" viewBox="0 0 190 18" fill="none" aria-hidden="true"><path d="M0 9h72M118 9h72" stroke="currentColor" stroke-width="1.5"/><path d="M95 0c1.6 6 3 7.400 9 9-6 1.600-7.400 3-9 9-1.600-6-3-7.400-9-9 6-1.600 7.400-3 9-9z" fill="currentColor"/></svg></div>
+    <div class="cards">
+      <article class="card"><img src="../assets/icons/hall.webp" width="148" height="148" alt=""><h3>Wedding halls</h3></article>
+      <article class="card"><img src="../assets/icons/villa.webp" width="148" height="148" alt=""><h3>Villas</h3></article>
+      <article class="card"><img src="../assets/icons/chalet.webp" width="148" height="148" alt=""><h3>Chalets</h3></article>
+      <article class="card"><img src="../assets/icons/camera.webp" width="148" height="148" alt=""><h3>Photo studios</h3></article>
+      <article class="card"><img src="../assets/icons/decor.webp" width="148" height="148" alt=""><h3>Decoration</h3></article>
+      <article class="card"><img src="../assets/icons/music.webp" width="148" height="148" alt=""><h3>Bands</h3></article>
+      <article class="card"><img src="../assets/icons/dj.webp" width="148" height="148" alt=""><h3>DJs</h3></article>
+      <article class="card"><img src="../assets/icons/coffee.webp" width="148" height="148" alt=""><h3>Hospitality</h3></article>
     </div>
   </div>
 </section>
 
-<section class="band">
+<section class="royal">
+  <svg class="curves a" viewBox="0 0 520 300" fill="none" aria-hidden="true"><defs><linearGradient id="ga1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b98a3c" stop-opacity="0"/><stop offset=".45" stop-color="#d9ab57"/><stop offset=".68" stop-color="#fff3cd"/><stop offset="1" stop-color="#b98a3c"/></linearGradient><radialGradient id="sa1"><stop offset="0" stop-color="#fffbe9"/><stop offset=".25" stop-color="#fbe2a0" stop-opacity=".7"/><stop offset="1" stop-color="#fbe2a0" stop-opacity="0"/></radialGradient></defs><path d="M60 0C130 92 250 78 350 96S480 170 520 214" stroke="url(#ga1)" stroke-width="2.5"/><path d="M300 0C390 40 402 120 424 190S480 280 520 296" stroke="url(#ga1)" stroke-width="2.5"/><circle cx="399" cy="109" r="26" fill="url(#sa1)"/></svg><svg class="curves b" viewBox="0 0 520 300" fill="none" aria-hidden="true"><defs><linearGradient id="gb1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b98a3c" stop-opacity="0"/><stop offset=".45" stop-color="#d9ab57"/><stop offset=".68" stop-color="#fff3cd"/><stop offset="1" stop-color="#b98a3c"/></linearGradient><radialGradient id="sb1"><stop offset="0" stop-color="#fffbe9"/><stop offset=".25" stop-color="#fbe2a0" stop-opacity=".7"/><stop offset="1" stop-color="#fbe2a0" stop-opacity="0"/></radialGradient></defs><path d="M60 0C130 92 250 78 350 96S480 170 520 214" stroke="url(#gb1)" stroke-width="2.5"/><path d="M300 0C390 40 402 120 424 190S480 280 520 296" stroke="url(#gb1)" stroke-width="2.5"/><circle cx="399" cy="109" r="26" fill="url(#sb1)"/></svg>
   <div class="wrap">
-    <div class="section-head">
-      <div class="ornament">✦</div>
-      <h2>How booking works</h2>
-      <p>Simple and transparent, from first request to confirmation.</p>
-    </div>
+    <div class="section-head"><h2>How booking works</h2><p>Simple and transparent, from first request to confirmation.</p><svg class="rule" viewBox="0 0 190 18" fill="none" aria-hidden="true"><path d="M0 9h72M118 9h72" stroke="currentColor" stroke-width="1.5"/><path d="M95 0c1.6 6 3 7.400 9 9-6 1.600-7.400 3-9 9-1.600-6-3-7.400-9-9 6-1.600 7.400-3 9-9z" fill="currentColor"/></svg></div>
     <div class="steps">
-      <div class="step"><h3>Choose area and date</h3><p>Only venues free on that day are shown, so you don't waste time calling around.</p></div>
-      <div class="step"><h3>Send a request</h3><p>Your name, phone and guest count. The owner is notified instantly and reminded until they reply.</p></div>
-      <div class="step"><h3>Confirm with a deposit</h3><p>The owner accepts, you pay the deposit directly to them, and you follow every step under “My bookings”.</p></div>
+      <div class="step"><img src="../assets/icons/tab_calendar.webp" width="150" height="150" alt=""><h3>Choose area and date</h3><p>Only venues free on that day are shown, so you don't waste time calling around.</p></div>
+      <div class="step"><img src="../assets/icons/n_booking_new.webp" width="150" height="150" alt=""><h3>Send a request</h3><p>Your name, phone and guest count. The owner is notified instantly and reminded until they reply.</p></div>
+      <div class="step"><img src="../assets/icons/n_confirmed.webp" width="150" height="150" alt=""><h3>Confirm with a deposit</h3><p>The owner accepts, you pay the deposit directly to them, and you follow every step under “My bookings”.</p></div>
     </div>
   </div>
 </section>
@@ -116,9 +82,8 @@
 <section id="owners">
   <div class="wrap owners">
     <div>
-      <div class="ornament" style="justify-content:flex-start">✦</div>
       <h2>For hall, villa and service owners</h2>
-      <p class="lead" style="font-size:17px">Put your venue in front of customers searching in your area, and manage booking requests from your phone.</p>
+      <p class="lead">Put your venue in front of customers searching in your area, and manage booking requests from your phone.</p>
       <ul class="checks">
         <li>Your own in-app dashboard: requests, photos, closed days and listing details.</li>
         <li>Instant notification for every request, with reminders so no customer slips away.</li>
@@ -127,6 +92,7 @@
       </ul>
     </div>
     <div class="panel">
+      <img src="../assets/icons/partner.webp" width="170" height="170" alt="">
       <h3>Join Ehjizli</h3>
       <p>In the app: menu ⋮ → “Owner sign-in” → send a join request. Or contact us directly and we'll add you.</p>
       <a class="btn btn-primary" href="https://wa.me/972524888190?text=I%20own%20a%20venue%20and%20would%20like%20to%20join%20Qaat">Contact us on WhatsApp</a>
@@ -134,10 +100,11 @@
   </div>
 </section>
 
-<section class="band cta">
+<section class="royal cta">
+  <svg class="curves a" viewBox="0 0 520 300" fill="none" aria-hidden="true"><defs><linearGradient id="ga2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b98a3c" stop-opacity="0"/><stop offset=".45" stop-color="#d9ab57"/><stop offset=".68" stop-color="#fff3cd"/><stop offset="1" stop-color="#b98a3c"/></linearGradient><radialGradient id="sa2"><stop offset="0" stop-color="#fffbe9"/><stop offset=".25" stop-color="#fbe2a0" stop-opacity=".7"/><stop offset="1" stop-color="#fbe2a0" stop-opacity="0"/></radialGradient></defs><path d="M60 0C130 92 250 78 350 96S480 170 520 214" stroke="url(#ga2)" stroke-width="2.5"/><path d="M300 0C390 40 402 120 424 190S480 280 520 296" stroke="url(#ga2)" stroke-width="2.5"/><circle cx="399" cy="109" r="26" fill="url(#sa2)"/></svg><svg class="curves b" viewBox="0 0 520 300" fill="none" aria-hidden="true"><defs><linearGradient id="gb2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b98a3c" stop-opacity="0"/><stop offset=".45" stop-color="#d9ab57"/><stop offset=".68" stop-color="#fff3cd"/><stop offset="1" stop-color="#b98a3c"/></linearGradient><radialGradient id="sb2"><stop offset="0" stop-color="#fffbe9"/><stop offset=".25" stop-color="#fbe2a0" stop-opacity=".7"/><stop offset="1" stop-color="#fbe2a0" stop-opacity="0"/></radialGradient></defs><path d="M60 0C130 92 250 78 350 96S480 170 520 214" stroke="url(#gb2)" stroke-width="2.5"/><path d="M300 0C390 40 402 120 424 190S480 280 520 296" stroke="url(#gb2)" stroke-width="2.5"/><circle cx="399" cy="109" r="26" fill="url(#sb2)"/></svg>
   <div class="narrow">
     <h2>Ready for your next occasion?</h2>
-    <p class="lead" style="margin-inline:auto">The app is available now, free, on the App Store and Google Play.</p>
+    <p class="lead">The app is available now, free, on the App Store and Google Play.</p>
     <div class="actions">
       <a class="btn btn-primary" href="app.html">Get the app</a>
     </div>
@@ -148,7 +115,7 @@
 <footer class="foot">
   <div class="wrap">
     <div>
-      <a class="brand" href="index.html"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="15" fill="#5b1f3a"/><path d="M17 50V30a15 15 0 0 1 30 0v20" fill="none" stroke="#e2c68c" stroke-width="3.2" stroke-linecap="round"/><path d="M24 50V32a8 8 0 0 1 16 0v18" fill="none" stroke="#e2c68c" stroke-width="2" stroke-linecap="round" opacity=".6"/><path d="M12 50h40" stroke="#e2c68c" stroke-width="3.2" stroke-linecap="round"/><circle cx="32" cy="14.5" r="2.4" fill="#e2c68c"/></svg><b>Ehjizli</b></a>
+      <a class="brand" href="index.html"><img src="../assets/mark-gold.webp" width="50" height="45" alt=""><b>Ehjizli</b></a>
       <p>Ehjizli (احجزلي) is a platform for booking wedding halls, villas, chalets and event services, connecting customers directly with venue owners.</p>
     </div>
     <div><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="app.html">Get the app</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Use</a></li><li><a href="delete-account.html">Delete your account</a></li></ul></div>
