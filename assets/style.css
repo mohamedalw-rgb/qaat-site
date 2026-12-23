@@ -46,6 +46,7 @@ section { padding: 76px 0; }
 .royal .curves { position: absolute; z-index: -1; width: clamp(210px, 25vw, 400px); max-width: none; pointer-events: none; }
 .royal .curves.a { top: -10px; right: -10px; }
 .royal .curves.b { bottom: -24px; left: -10px; transform: rotate(180deg); }
+@media (min-width: 861px) and (max-width: 1240px) { .royal .curves { width: 170px; } }
 .gilt { background: var(--gilt-text); -webkit-background-clip: text; background-clip: text; color: transparent; }
 
 .hero { padding: 76px 0 96px; }
